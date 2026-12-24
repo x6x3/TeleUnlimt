@@ -1,0 +1,8 @@
+--- !tapi-tbd-v3
+archs: [ armv7 ]
+platform: ios
+install-name: /System/Library/Frameworks/Foundation.framework/Foundation
+exports:
+  - archs: [ armv7 ]
+    symbols: [ _NSStringFromClass, ___CFConstantStringClassReference ]
+...

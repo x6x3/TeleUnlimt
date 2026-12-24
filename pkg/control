@@ -1,0 +1,13 @@
+Package: com.x6x3.teleunlimt
+Name: Unlimited accs for Telegram
+Version: 1.0
+Architecture: ARC
+Maintainer: x6x3
+Author: x6x3
+Section: Tweaks
+Depends: mobilesubstrate
+Homepage: https://github.com/x6x3/TeleUnlimt
+Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
+Depiction: https://x6x3.github.io/repo/teleunlimt.html
+SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
+Description: Add unlimited accounts in Telegram
